@@ -1,0 +1,7 @@
+{
+  "fetched_at": "2026-12-18T10:29:27.808493+00:00",
+  "market": "gl=ir, hl=fa",
+  "project": "vandidad-site",
+  "usage_after_run": "{\n \"روز\": \"2026-12-18\",\n \"سقفِ_کل\": 120,\n \"سقفِ_هر_پروژه\": 70,\n \"مصرف\": {\n  \"_all\": 13,\n  \"vandidad-site\": 13\n }\n}",
+  "results": []
+}
